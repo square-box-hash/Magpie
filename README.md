@@ -67,3 +67,7 @@ If the server is down the save is queued in `chrome.storage.local` and retried e
 - Private use on your own devices.
 - `ffmpeg` must be on PATH for the audio extraction step.
 - Duplicate URLs are skipped unless the previous attempt `failed`.
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
