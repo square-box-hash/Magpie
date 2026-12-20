@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+server/library.db
+server/library.db-wal
+server/library.db-shm
+server/music/
